@@ -1,0 +1,32 @@
+TEST_CASE_1 - Full User Flow: Sign Up → Login → Add to Cart → Open Order Modal → Close → Logout
+
+Preconditions:
+1. Launch a web browser
+2. Navigate to: https://www.demoblaze.com/
+
+Steps:
+1. Click the "Sign up" button in the top navigation bar
+2. Enter a new username and password in the modal window
+3. Click the "Sign up" button to register the user
+4. Accept the alert confirming successful registration
+
+5. Reopen the site in a new browser session
+6. Click the "Log in" button
+7. Enter the same credentials used during sign-up
+8. Click "Log in" to sign in
+
+9. Select a product from the homepage
+10. Open the product detail page and click "Add to cart"
+11. Accept the confirmation alert
+12. Navigate to the "Cart" page
+13. Click "Place Order" to open the order modal
+
+14. Immediately close the order modal (no form fields are filled)
+15. Click "Log out" to end the session
+16. Close all browser windows
+
+Note:
+- The purchase process is not completed in this test because it requires filling out sensitive payment fields 
+- (e.g., card number, name, etc.). For the scope of this automation, only opening and closing the "Place Order"
+- modal was tested to verify its functionality.
+- The test is structured as one continuous flow from user registration to logout.
